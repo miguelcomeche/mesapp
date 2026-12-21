@@ -27,6 +27,7 @@ export type Database = {
           session_id: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -77,6 +78,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -133,6 +135,7 @@ export type Database = {
           tips_cash: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           card_sales?: number
           cash_in_total?: number
@@ -221,6 +224,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           auto_marchar_enabled?: boolean
@@ -270,8 +274,9 @@ export type Database = {
           created_by_name: string | null
           id: string
           restaurant_id: string
-          summary: Json
+          summary: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           closing_date: string
           created_at?: string
@@ -279,7 +284,7 @@ export type Database = {
           created_by_name?: string | null
           id?: string
           restaurant_id: string
-          summary: Json
+          summary: NonNullable<Json>
         }
         Update: {
           closing_date?: string
@@ -288,7 +293,7 @@ export type Database = {
           created_by_name?: string | null
           id?: string
           restaurant_id?: string
-          summary?: Json
+          summary?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -316,6 +321,7 @@ export type Database = {
           y: number
           zone: string
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           created_at?: string
@@ -363,6 +369,7 @@ export type Database = {
           tax_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city?: string | null
@@ -415,6 +422,7 @@ export type Database = {
           unit_price: number
           vat_rate: number
         }
+        ComputedFields: never
         Insert: {
           base_amount?: number
           created_at?: string
@@ -462,6 +470,7 @@ export type Database = {
           updated_at: string
           year: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -501,6 +510,7 @@ export type Database = {
           tax_amount: number
           vat_rate: number
         }
+        ComputedFields: never
         Insert: {
           base_amount?: number
           created_at?: string
@@ -582,6 +592,7 @@ export type Database = {
           waiter_name: string | null
           year: number
         }
+        ComputedFields: never
         Insert: {
           cash_session_id?: string | null
           created_at?: string
@@ -761,6 +772,7 @@ export type Database = {
           station: Database["public"]["Enums"]["order_station"]
           status: Database["public"]["Enums"]["order_item_status"]
         }
+        ComputedFields: never
         Insert: {
           course?: Database["public"]["Enums"]["order_course"] | null
           created_at?: string
@@ -818,6 +830,7 @@ export type Database = {
           subcategory: string | null
           vat_rate: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           available?: boolean
@@ -878,6 +891,7 @@ export type Database = {
           name: string
           restaurant_id: string
         }
+        ComputedFields: never
         Insert: {
           applicable_categories?: string[]
           created_at?: string
@@ -906,6 +920,7 @@ export type Database = {
           name: string
           price_adjustment: number
         }
+        ComputedFields: never
         Insert: {
           available?: boolean
           created_at?: string
@@ -952,6 +967,7 @@ export type Database = {
           table_session_id: string | null
           unit_price_snapshot: number | null
         }
+        ComputedFields: never
         Insert: {
           action_type: string
           created_at?: string
@@ -1006,6 +1022,7 @@ export type Database = {
           order_item_id: string
           price: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1074,6 +1091,7 @@ export type Database = {
           unit_price: number
           vat_rate_snapshot: number | null
         }
+        ComputedFields: never
         Insert: {
           added_by_waiter_id?: string | null
           base_unit_price?: number
@@ -1186,6 +1204,7 @@ export type Database = {
           session_id: string
           status: Database["public"]["Enums"]["order_status"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1223,6 +1242,7 @@ export type Database = {
           payment_id: string
           quantity_paid: number
         }
+        ComputedFields: never
         Insert: {
           amount_paid: number
           created_at?: string
@@ -1266,6 +1286,7 @@ export type Database = {
           voided_by: string
           voided_by_name: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           payment_id: string
@@ -1316,6 +1337,7 @@ export type Database = {
           tip: number | null
           voided: boolean
         }
+        ComputedFields: never
         Insert: {
           amount: number
           cash_session_id?: string | null
@@ -1389,6 +1411,7 @@ export type Database = {
           support_email: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           allow_demo_restaurants?: boolean
           base_domain?: string
@@ -1437,6 +1460,7 @@ export type Database = {
           template_type: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           content?: Json | null
@@ -1506,6 +1530,7 @@ export type Database = {
           type: Database["public"]["Enums"]["printer_type"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           bridge_token?: string | null
@@ -1561,6 +1586,7 @@ export type Database = {
           station: Database["public"]["Enums"]["order_station"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           color?: string
@@ -1613,6 +1639,7 @@ export type Database = {
           restaurant_id: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -1656,6 +1683,7 @@ export type Database = {
           restaurant_id: string
           session_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -1721,6 +1749,7 @@ export type Database = {
           status: Database["public"]["Enums"]["reservation_status"]
           table_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           external_id?: string | null
@@ -1783,6 +1812,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           closed?: boolean
           created_at?: string
@@ -1825,6 +1855,7 @@ export type Database = {
           tickets_enabled: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           analytics_enabled?: boolean
           created_at?: string
@@ -1877,6 +1908,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           buffer_minutes?: number
           created_at?: string
@@ -1915,6 +1947,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           closed?: boolean
           created_at?: string
@@ -1952,6 +1985,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           restaurant_id: string
@@ -2012,6 +2046,7 @@ export type Database = {
           waiters_can_invoice: boolean
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city?: string | null
@@ -2093,6 +2128,7 @@ export type Database = {
           updated_at: string
           zone: string | null
         }
+        ComputedFields: never
         Insert: {
           active_session_id?: string | null
           created_at?: string
@@ -2144,6 +2180,7 @@ export type Database = {
           total_amount: number
           waiter_id: string | null
         }
+        ComputedFields: never
         Insert: {
           closed_at?: string | null
           closed_by_waiter_id?: string | null
@@ -2240,6 +2277,7 @@ export type Database = {
           status: Database["public"]["Enums"]["table_status"]
           width: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           capacity?: number
@@ -2300,6 +2338,7 @@ export type Database = {
           order_item_id: string
           ticket_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -2332,7 +2371,7 @@ export type Database = {
       ticket_templates: {
         Row: {
           active: boolean
-          blocks: Json
+          blocks: NonNullable<Json>
           created_at: string
           id: string
           is_default: boolean
@@ -2340,12 +2379,13 @@ export type Database = {
           name: string
           paper_width: number
           restaurant_id: string
-          settings: Json
+          settings: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
-          blocks?: Json
+          blocks?: NonNullable<Json>
           created_at?: string
           id?: string
           is_default?: boolean
@@ -2353,12 +2393,12 @@ export type Database = {
           name: string
           paper_width?: number
           restaurant_id: string
-          settings?: Json
+          settings?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
           active?: boolean
-          blocks?: Json
+          blocks?: NonNullable<Json>
           created_at?: string
           id?: string
           is_default?: boolean
@@ -2366,7 +2406,7 @@ export type Database = {
           name?: string
           paper_width?: number
           restaurant_id?: string
-          settings?: Json
+          settings?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: [
@@ -2385,6 +2425,7 @@ export type Database = {
           role: Database["public"]["Enums"]["user_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role?: Database["public"]["Enums"]["user_role"]
@@ -2407,6 +2448,7 @@ export type Database = {
           restaurant_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -2439,6 +2481,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           color?: string | null
@@ -2652,7 +2695,7 @@ export type Database = {
         }[]
       }
       list_global_users: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           email: string
           global_roles: Database["public"]["Enums"]["user_role"][]
